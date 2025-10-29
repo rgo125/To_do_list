@@ -1,0 +1,246 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: rgb(188, 188, 188);
+  font-family: 'Roboto Condensed', Helvetica, sans-serif;
+  color: rgb(80, 80, 80);
+  font-weight: 900;
+  height: 100vh;
+  width: 100vw;
+}
+
+#rightSide{
+  width: 80%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#sideBar{
+  color: white;
+  width: 20%;
+  background-color: rgb(33, 162, 255);
+  padding: 20px;
+  gap: 20px;
+}
+
+#sideBar li{
+  padding: 10px;
+  font-size: 20px;
+}
+
+#sidebar h1{
+  font-size: 100px;
+}
+
+#content {
+    padding: 15%;
+    padding-top: 5%;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow: auto;
+    gap: 50px;
+    background-color: rgb(216, 226, 241);
+}
+
+.project{
+  padding: 40px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: rgb(255, 188, 126);
+  box-shadow: 1px 6px 10px rgba(0, 0, 0, 0.208); /* cast shadow downward */
+}
+
+#myTitle{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.project #myDescr{
+  height: 5px;
+  padding: 0px;
+}
+
+.project h1{
+  font-size: 30px;
+}
+
+.subtask h1{
+  font-size: 15px;
+}
+
+.project h2{
+  font-size: 12px;
+}
+
+button{
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  appearance: none;       /* removes default OS styling */
+  -webkit-appearance: none; /* Safari & Chrome */
+  border: none;          /* removes borders */
+  cursor: pointer;
+}
+
+#editButton{
+  background: url("images/edit.svg") no-repeat center center, rgb(210, 254, 254);
+  background-size: 70% auto; /* scale the image smaller than the button */
+  
+}
+
+#deleteTask{
+  background: url("images/trash.png") no-repeat center center, rgb(210, 254, 254);
+  background-size: 80% auto; /* scale the image smaller than the button */
+}
+
+#addTaskDiv{
+  display: flex;
+  flex-direction: column;
+}
+
+#dropDownDiv{
+  display: flex;
+  align-items: center;
+}
+
+#dropDown{
+  background: url("images/dropDown.png") no-repeat center center;
+  background-size: 100% auto; /* scale the image smaller than the button */
+  width: 30px;
+  height: 30px;
+}
+
+#addTask{
+  width: 200px;
+  font-size: 15px;
+  background: none;
+  color: rgb(70, 58, 22);
+  border: none;
+  font-style: italic;
+}
+
+#notesButton{
+  font-family: "Roboto Condensed";
+  width: 50px;
+  background-color: rgb(210, 254, 254);
+  text-align: center;
+
+}
+
+#nav{
+  background-color: rgb(255, 255, 255);
+  height: 150px;
+  box-shadow: 3px 6px 6px rgba(0, 0, 0, 0.208); /* cast shadow downward */
+  z-index: 1;
+}
+
+#profile_picture{
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+}
+
+#topNav{
+  display: flex;
+  padding-left: 2%;
+  padding-right: 2%;
+  gap: 2%;
+  align-items: center;
+}
+
+label{
+  display: flex;
+  align-items: center;
+  gap: 1%;
+}
+
+#name{
+  margin-left: auto;
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+}
+
+#searchIcon{
+  height: 20px;
+  width: 20px;
+}
+
+#bottomNav{
+  display: flex;
+  padding-left: 2%;
+  padding-right: 2%;
+  gap: 2%;
+  align-items: center;
+}
+
+#newProj{
+  font-family: 'Roboto Condensed', Helvetica, sans-serif;
+  width: 150px;
+  height: auto;
+  background-color: rgb(33, 162, 255);
+  margin-left: auto;
+  padding: 1%;
+  font-size: 20px;
+  color: white;
+  border-radius: 25px;
+}
+
+#dashInfo{
+  gap: 3%;
+  display: flex;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+
+#completed{
+  color: rgb(135, 181, 135);
+}
+
+#notCompleted{
+  color: rgb(254, 163, 163);
+}
+
+#navButtons{
+  margin-left: auto;
+}
+
+#profile{
+  width: 20px;
+  margin-left: auto;
+  height: 20px;
+}
+
+#welcome{
+  font-size: 25px;
+}
+
+#search{
+  border-radius: 20px;
+  background-color: rgb(216, 226, 241);
+  height: 40px;
+  width: 500px;
+}
+
+.subtask{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 1%;
+  background-color: rgb(255, 255, 255);
+  border: 5px solid rgb(255, 255, 255);
+  border-radius: 10px;
+  padding-left: 20px;
+  font-size: 10px;
+  color: rgb(119, 119, 119);
+  font-weight: 900;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.208); /* cast shadow downward */
+}
+

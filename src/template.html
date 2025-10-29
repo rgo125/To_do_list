@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oi&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id = "sideBar">
+        <h1>Your Projects</h1>
+        <li>Apply to college</li>
+        <li>Get a job</li>
+        <li>Get the car fixed</li>
+        <li>Rent the house out</li>
+        <li>Meet up with dave for drinks</li>
+        <li>Go grocery shopping</li>
+        <li>Write a few pages of that book</li>
+        <li>Some other random project</li>
+    </div>
+    <div id = "rightSide">
+        <div id = "nav">
+            <div id = "topNav">
+                <label>
+                    <img src="images/search.png" id = "searchIcon">
+                    <input type="search" name = "search" id = "search">
+                </label>
+
+                <div id="dashInfo">
+                    <p id = "completed">Projects completed: 15</p>
+                    <p id = "notCompleted">Projects to complete: 5</p>
+                </div>
+
+                <div id = "name">
+                    <img src="images/profile.png" id = "profile">
+                    <p> John Doe </p>
+                </div>
+                
+            </div>
+            <div id = "bottomNav">
+                <img id = "profile_picture" src ="images/profile_picture.png" alt="">
+                <p id = "welcome">Welcome @JohnDoe!</p>
+                <div id = "navButtons">
+                    <button id="newProj">New Project +</button>
+                    <button id = "newProj">Share</button>
+                    <button id = "newProj">Download</button>
+                </div>
+            </div>
+        </div>
+
+        <div id = 'content'>
+            
+        </div>
+    </div>
+
+    <dialog id="popupForm">
+        <h2>New Task</h2>
+        <form method="dialog" id = "taskForm">
+            <div>
+                <label>
+                    Title: 
+                    <input type="text" name="title" id="title"/>
+                </label>
+            </div>
+            <div>
+                <label>
+                    Description:
+                    <input type="text" name = "descr" id ="descr"/>
+                </label>
+            </div>
+            <div>
+                <label>
+                    Notes:
+                    <input type="text" name = "note", id = "note"/>
+                    <button id="addNote">Add Note</button>
+                </label>
+            </div>
+            <input type="submit" id="submit" value="Submit" />
+        </form>
+      </dialog>
+</body>
+</html>
